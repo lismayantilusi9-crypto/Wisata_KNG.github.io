@@ -183,7 +183,7 @@ include "koneksi.php";
         <div class="container text-center mt-5">
             <img src="gambar/logo luar.png" alt="Pesona Wisata Kuningan" class="img-fluid main-logo mb-3">
             <h1 class="hero-title mb-2">Jelajahi Keindahan<br>Alam Kuningan</h1>
-            <p class="hero-subtitle">Portal Resmi Pariwisata Anda - Destinasi Tak Terlupakan</p>
+            <p class="hero-subtitle">Berhenti Berimajinasi, Saatnya Menjejakkan Kaki di Pesona Kuningan!</p>
         </div>
     </div>
 
